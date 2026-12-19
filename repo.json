@@ -1,0 +1,64 @@
+[
+  {
+    "Author": "Colvar91",
+    "Name": "RP Companion",
+    "InternalName": "RpCompanion",
+    "AssemblyVersion": "0.5.11.0",
+    "Description": "Chat window for roleplayers with custom tabs, RP colouring and long messages. German, English, French and Japanese. Command: /rpchat",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Colvar91/RpCompanion",
+    "Tags": [
+      "roleplay",
+      "rp",
+      "chat"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A roleplay-friendly chat window.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/RpCompanion/images/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
+    "LastUpdate": 1797708666,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  },
+  {
+    "Author": "MeisterCraft",
+    "Name": "MeisterCraft",
+    "InternalName": "MeisterCraft",
+    "AssemblyVersion": "1.1.0.1",
+    "Description": "Find a rotation for your stats, generate macros or craft a batch with its components. Supports food, medicine and Cosmic Exploration. Use /mcraft to open. English, German, French and Japanese.\n\nSolver based on raphael-rs (Apache-2.0).",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Colvar91/MeisterCraft",
+    "Tags": [
+      "crafting",
+      "solver",
+      "macro",
+      "cosmic exploration"
+    ],
+    "CategoryTags": [
+      "jobs"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Plan crafting rotations, copy macros and queue orders in FFXIV.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/Colvar91/MeisterCraft/main/src/MeisterCraft/images/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Colvar91/MeisterCraft/main/dist/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Colvar91/MeisterCraft/main/dist/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Colvar91/MeisterCraft/main/dist/latest.zip",
+    "LastUpdate": 1797453976,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
