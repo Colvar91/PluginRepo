@@ -3,7 +3,7 @@
     "Author": "Colvar91",
     "Name": "RP Companion",
     "InternalName": "RpCompanion",
-    "AssemblyVersion": "0.5.11.0",
+    "AssemblyVersion": "0.5.12.0",
     "Description": "Chat window for roleplayers with custom tabs, RP colouring and long messages. German, English, French and Japanese. Command: /rpchat",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Colvar91/RpCompanion",
@@ -23,7 +23,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Colvar91/RpCompanion/master/dist/latest.zip",
-    "LastUpdate": 1797708666,
+    "LastUpdate": 1797742145,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false
