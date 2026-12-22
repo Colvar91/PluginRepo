@@ -2,8 +2,8 @@
 
     python update.py
 
-Runs every hour as a GitHub Action (.github/workflows/update.yml). To add a plugin, add the
-address of its repo.json to plugins.json. If a plugin cannot be read, its last known entry
+No longer runs: since 2026-12-22 every plugin has its own link again and this list stays at
+its last state (see README.md). Until then it ran every hour as a GitHub Action. If a plugin cannot be read, its last known entry
 stays, so a short outage never removes a plugin from the list.
 """
 

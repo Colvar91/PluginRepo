@@ -1,24 +1,19 @@
 # Colvar's Dalamud plugins
 
-One link for all of my **Final Fantasy XIV** plugins. You need
-[XIVLauncher](https://goatcorp.github.io/) with Dalamud enabled.
+> [!WARNING]
+> **This shared list is no longer updated.** Each plugin has its own link again. Through this link
+> the plugins stay at their last version: RP Companion 0.5.18.1 and MeisterCraft 1.1.0.1.
 
-## Install
+## Switching to the plugin's own link
 
-1. In game, open `/xlsettings` and select the **Experimental** tab.
-2. Under **Custom Plugin Repositories**, enter this address, add it with **+** and save:
+Dalamud remembers which link a plugin came from, so please keep to this order. Your settings stay.
 
-   ```text
-   https://raw.githubusercontent.com/Colvar91/PluginRepo/main/repo.json
-   ```
+1. In game, open `/xlplugins` and delete every plugin you installed through this list.
+2. Open `/xlsettings` and select the **Experimental** tab. Under **Custom Plugin Repositories**,
+   remove this list and add the own link of each plugin you use (see below) with **+**. Save.
+3. Open `/xlplugins` and install the plugins again.
 
-3. Open `/xlplugins` and install the plugins you want.
-
-> [!IMPORTANT]
-> **Already using one of these plugins?** Its own link keeps working, so you don't have to change
-> anything. If you want to switch to this one, do it in this order: delete the plugin in
-> `/xlplugins`, replace the old link with the new one, then install the plugin again. Your settings
-> stay. If you only remove the old link, Dalamud stops loading the plugin.
+If you only remove this link without deleting the plugins first, Dalamud stops loading them.
 
 ## Plugins
 
@@ -30,7 +25,8 @@ One link for all of my **Final Fantasy XIV** plugins. You need
     <td>
       <b><a href="https://github.com/Colvar91/RpCompanion">RP Companion</a></b> · <code>/rpchat</code><br>
       A chat window for roleplayers: colours your roleplay as you type, sends long posts in one go
-      and keeps your scene in focus.
+      and keeps your scene in focus.<br>
+      Own link: <code>https://raw.githubusercontent.com/Colvar91/RpCompanion/master/repo.json</code>
     </td>
   </tr>
   <tr>
@@ -40,7 +36,8 @@ One link for all of my **Final Fantasy XIV** plugins. You need
     <td>
       <b><a href="https://github.com/Colvar91/MeisterCraft">MeisterCraft</a></b> · <code>/mcraft</code><br>
       Plan crafting rotations for your stats, copy them as macros or queue a whole batch with its
-      components. Supports Cosmic Exploration.
+      components. Supports Cosmic Exploration.<br>
+      Own link: <code>https://raw.githubusercontent.com/Colvar91/MeisterCraft/main/repo.json</code>
     </td>
   </tr>
 </table>
